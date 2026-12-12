@@ -4,10 +4,6 @@
 
 Designed and implemented a simulated enterprise network using Cisco Packet Tracer to provide departmental communication, network security, centralized services and external network connectivity.
 
-## Network Topology
-
-![Enterprise Network Topology](Screenshots/Final_Network_Topology.png)
-
 ## Objectives
 
 - Design a structured enterprise network.
